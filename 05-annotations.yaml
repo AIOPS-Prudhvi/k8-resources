@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+metadata:
+ name: annotations
+ labels:
+   project: roboshop
+   environment: dev
+ annotations:
+    imageregistry: "https://hub.docker.com/"
+spec:
+  - name: nxinx
+    image: nginx        
+
+

@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: labels-demo
+  labels:
+    environment: dev
+    project: roboshop
+spec:
+  - name: nxinx
+    image: nginx    
