@@ -1,7 +1,7 @@
 apiVersion: vi 
 kind: Pod
 metadata:
-  name: nginx-pod
+  name: nginx
   labels:
     environment: dev
     project: roboshop
