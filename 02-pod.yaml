@@ -10,6 +10,6 @@ spec:
   - name: nginx
     image: nginx:latest
     ports:
-      containerport: 80
+    - containerport: 80
 
 
