@@ -1,0 +1,15 @@
+apiVersion: vi 
+kind: pod
+metadata:
+  name: nginx-pod
+  labels:
+    environment: dev
+    project: roboshop
+spec:
+  containers:
+    name: nginx
+    image: nginx:latest
+    ports:
+      containerport: 8080
+
+
