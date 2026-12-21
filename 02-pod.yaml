@@ -2,15 +2,14 @@ apiVersion: vi
 kind: Pod
 metadata:
   name: nginx
-  namespace: roboshop
   labels:
     environment: dev
     project: roboshop
 spec:
   containers:
-    name: nginx
-    image: nginx:latest
-    ports:
-      containerport: 80
+    - name: nginx
+      image: nginx:latest
+      ports:
+        containerport: 80
 
 
