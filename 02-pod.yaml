@@ -7,9 +7,9 @@ metadata:
     project: roboshop
 spec:
   containers:
-    - name: nginx
-      image: nginx:latest
-      ports:
-        containerport: 80
+  - name: nginx
+    image: nginx:latest
+    ports:
+      containerport: 80
 
 
