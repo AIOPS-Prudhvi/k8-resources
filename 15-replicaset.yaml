@@ -17,6 +17,8 @@ spec:
   template:
     metadata:
       labels:
+        project: roboshop
+        environment: dev
         tier: frontend
     spec:
       containers:
