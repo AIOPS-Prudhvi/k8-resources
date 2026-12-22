@@ -23,7 +23,7 @@ spec:
 apiVersion: v1
 kind: Pod
 metadata:
-  name: nginx
+  name: almalinux
   labels:
     environment: dev
     project: roboshop
@@ -31,5 +31,6 @@ metadata:
     tier: frontend-tier
 spec:
   containers:
-  - name: nginx
-    image: nginx:latest
+  - name: almalinux
+    image: almalinux:9
+    sleep: [ "100", "seconds" ]
