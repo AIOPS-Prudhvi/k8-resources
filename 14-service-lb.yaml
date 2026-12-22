@@ -12,6 +12,7 @@ spec:
     - protocol: TCP
       port: 80
       targetPort: 9376
+      nodePort: 30008
   type: LoadBalancer
 
 ---
