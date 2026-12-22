@@ -33,4 +33,3 @@ spec:
   containers:
   - name: almalinux
     image: almalinux:9
-    sleep: [ "100", "seconds" ]
