@@ -13,3 +13,19 @@ spec:
       port: 80
       targetPort: 9376
   type: LoadBalancer
+
+---
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-lb
+  labels:
+    environment: dev
+    project: roboshop
+    component: frontend
+    tier: frontend-tier
+spec:
+  containers:
+  - name: nginx-lb
+    image: nginx:latest
