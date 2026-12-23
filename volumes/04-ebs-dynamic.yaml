@@ -3,6 +3,7 @@ kind: StorageClass
 metadata:
   name: roboshop-ebs
 provisioner: ebs.csi.aws.com
+reclaimPolicy: Retain
 volumeBindingMode: WaitForFirstConsumer
 # ---
 # apiVersion: v1
